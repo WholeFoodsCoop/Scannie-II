@@ -2945,7 +2945,8 @@ $costModeSwitch
             <li><a href="#" id="ExportCsvAnchor">Generate File (csv)</a></li>
             <li><a href="../../../../git/fannie/batches/newbatch/BatchImportExportPage.php" target="_blank">Batch Import</a> 
                 | <span style="cursor: pointer; color: purple" id="openSessionNotepad">Open Session Notepad</span> </li>
-            <li><button class="btn-not-btn" type="submit" href="#" onclick="goToPage('../../../../git/fannie/admin/labels/SignFromSearch.php');">Print Signs/Tags</button></li>
+            <li>Print <button class="btn-not-btn" type="submit" href="#" onclick="goToPage('../../../../git/fannie/admin/labels/SignFromSearch.php');">Full Signs/Tags</button>
+             | <button class="btn-not-btn" type="submit" href="#" onclick="goToPage('../../../../git/fannie/admin/labels/LessSignFromSearch.php');">Less Signs/Tags</button></li>
         </div>
     </div>
     <div class="col-lg-2">
