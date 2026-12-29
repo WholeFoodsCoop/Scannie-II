@@ -65,7 +65,11 @@ WHERE d.tdate > NOW() - INTERVAL 30 DAY
             $vendorID = $row['default_vendor_id'];
             $data[$upc]['brand'] = $brand;
             $data[$upc]['desc'] = $desc;
-            $data[$upc]['mt'] = $mt;
+            if (isset($data[$upc]['mt'])) {
+                $data[$upc]['mt'] += $mt;
+            } else {
+                $data[$upc]['mt'] = $mt;
+            }
             $data[$upc]['cost'] = $cost;
             $data[$upc]['vendorID'] = $vendorID;
             $sumMt += $mt;
